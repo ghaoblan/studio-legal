@@ -331,7 +331,7 @@
     <header class="hero">
       <div class="brand-row">
         <span class="brand-badge">StitchGrid · Sunlit Linen Atelier</span>
-        <span class="meta-pill">Effective Date: December 8, 2026</span>
+        <span class="meta-pill">Effective Date: December 9, 2026</span>
       </div>
       <h1>Privacy Policy</h1>
       <p class="subtitle">
@@ -352,7 +352,7 @@
         <li><strong>Offline-first &amp; no accounts:</strong> StitchGrid requires no registration, login, email, or cloud profile. We do not operate backend servers or collect your gameplay progress.</li>
         <li><strong>On-device storage only:</strong> Your solved puzzles, Quilt Gallery, Buttons wallet, Daily Streak, achievements, stats, and settings are stored locally on your device.</li>
         <li><strong>Transparent ads &amp; consent:</strong> Google AdMob is initialized only after Google UMP (User Messaging Platform) consent. There are zero banner ads, and you can update consent anytime in Settings.</li>
-        <li><strong>One-time Remove Ads purchase:</strong> Handled securely by Google Play Billing; we never see or store your payment card or billing details.</li>
+        <li><strong>Optional In-App Purchases (5 SKUs):</strong> Non-consumable <code>remove_ads_vip</code> (restorable via Restore Purchases) and consumable packs (<code>starter_bundle</code>, <code>coins_small</code>, <code>coins_medium</code>, <code>piggy_bank</code>) are handled securely by Google Play Billing; we never see or store your payment card or billing details.</li>
       </ul>
     </aside>
 
@@ -419,7 +419,7 @@
               </tr>
               <tr>
                 <td><strong>Ad Pacing &amp; Entitlement Cache</strong></td>
-                <td>Local interstitial cooldown timers, level-win counters, review prompt cooldown timestamps, and cached Remove Ads purchase status.</td>
+                <td>Local interstitial cooldown timers, level-win counters, review prompt cooldown timestamps, and cached non-consumable <code>remove_ads_vip</code> entitlement status.</td>
               </tr>
             </tbody>
           </table>
@@ -456,12 +456,13 @@
       <section class="card" id="purchases">
         <h2>4. In-App Purchases (Google Play Billing)</h2>
         <p>
-          StitchGrid offers a single optional, non-consumable in-app purchase: <strong>Remove Ads</strong> (<code>starter_bundle, remove_ads_vip, coins_small, coins_medium, piggy_bank</code>). Purchasing Remove Ads permanently disables <strong>all</strong> ads across StitchGrid (both interstitial and rewarded), skips Google Mobile Ads SDK initialization and ad requests, and hides all ad prompts for an uninterrupted experience.
+          StitchGrid offers optional in-app purchases processed securely through <strong>Google Play Billing</strong>:
         </p>
         <ul>
+          <li><strong>Non-consumable purchase:</strong> <code>remove_ads_vip</code> — permanently removes ads across StitchGrid plus grants a VIP bonus, skipping Google Mobile Ads SDK initialization and all ad requests/prompts. You can restore this entitlement on a new or reset Android device signed into the same Google account via <strong>Settings → Restore Purchases</strong> or inside the <strong>Craft Shop</strong>.</li>
+          <li><strong>Consumable packs:</strong> <code>starter_bundle</code>, <code>coins_small</code>, <code>coins_medium</code>, and <code>piggy_bank</code> — optional in-game Button and booster packs delivered directly to your local Atelier wallet upon purchase.</li>
           <li>All transactions, receipts, taxes, refunds, and purchase restorations are processed directly by <strong>Google Play Billing</strong>.</li>
           <li>Ghaoblan Studio never receives or stores your credit card number, bank account, or billing address.</li>
-          <li>You can restore your Remove Ads entitlement on a new or reset Android device signed into the same Google account via <strong>Settings → Restore Purchases</strong> or inside the <strong>Craft Shop</strong>.</li>
         </ul>
       </section>
 
@@ -495,7 +496,7 @@
           Because StitchGrid stores all gameplay data locally on your device and maintains no developer accounts or cloud records, you have immediate control over your data at all times:
         </p>
         <ul>
-          <li><strong>Reset Gameplay Progress In-App:</strong> Open <strong>Settings → Reset Progress</strong> to clear solved puzzles, streaks, stats, achievements, and Buttons stored locally (your Remove Ads purchase remains safely preserved).</li>
+          <li><strong>Reset Gameplay Progress In-App:</strong> Open <strong>Settings → Reset Progress</strong> to clear solved puzzles, streaks, stats, achievements, and Buttons stored locally (your non-consumable <code>remove_ads_vip</code> entitlement remains safely preserved and restorable).</li>
           <li><strong>Delete All Local App Data:</strong> Clear StitchGrid’s storage in Android <strong>Settings → Apps → StitchGrid → Storage → Clear storage</strong>, or uninstall StitchGrid from your device.</li>
           <li><strong>Update Ad Consent &amp; Advertising ID:</strong> Open <strong>Settings → Ad Privacy Preferences</strong> inside StitchGrid, or manage/delete your Advertising ID in Android system settings and <a href="https://myadcenter.google.com/" rel="noopener noreferrer">Google My Ad Center</a>.</li>
           <li><strong>Manage Purchases:</strong> View or manage Google Play purchase history directly in your Google Play account settings.</li>
@@ -523,13 +524,13 @@
         <ul>
           <li><strong>Publisher:</strong> Ghaoblan Studio</li>
           <li><strong>App Name &amp; Package:</strong> StitchGrid (<code>com.ghaoblan.stitchgrid</code>)</li>
-          <li><strong>Support Email:</strong> <a href="mailto:support@ghaoblan.com">support@ghaoblan.com</a></li>
+          <li><strong>Support Email:</strong> <a href="mailto:ghao.blan@outlook.com">ghao.blan@outlook.com</a></li>
         </ul>
       </section>
     </main>
 
     <footer>
-      <p>StitchGrid · Privacy Policy · Effective December 8, 2026 · Ghaoblan Studio</p>
+      <p>StitchGrid · Privacy Policy · Effective December 9, 2026 · Ghaoblan Studio</p>
     </footer>
   </div>
 </body>
